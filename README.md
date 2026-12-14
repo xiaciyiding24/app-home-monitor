@@ -41,3 +41,6 @@ tests/        # 36 个测试用例
 ## License
 
 MIT
+## English
+
+**Financial-industry ad & announcement monitor (v11.0).** Watches 272 sources (198 apps + 35 institution sites + 20 financial media + 12 forums + 7 self-media) for ad placements, product recommendations and opinion signals across funds, banking, securities, insurance and wealth management. OCR (carousel frame-by-frame), text-intent classification and video poster extraction feed cross-institution comparison matrices, ad-copy similarity, reuse detection, sentiment & anomaly alerts, and a 14-section Word report. Public non-login pages only — no stored credentials or personal data.
