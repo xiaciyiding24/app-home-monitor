@@ -1,5 +1,17 @@
 # app-home-monitor
 
+<a id="top"></a>
+
+![封面：金融广告 全域监控 — Finance Ad & Announcement Monitor](assets/cover.png)
+
+> **中文** · 272 个公开数据源，轮播逐帧 OCR、情感趋势与跨机构广告对比，一份报告看清竞品动作。
+>
+> **English** · Monitor 272 public finance sources for ad creatives, product recommendations and opinion signals with carousel OCR, sentiment and anomaly alerts, cross-institution comparisons and 14-section Word reports.
+
+**中文** · [English](#english)
+
+---
+
 金融机构专属公告广告监控与分析（v11.0）。监控 **272 个数据源**的广告投放、产品推荐与舆论信息，覆盖基金/银行/券商/保险/第三方销售/财富管理/期货等类别。
 
 ## 数据源（272 个）
@@ -44,3 +56,5 @@ MIT
 ## English
 
 **Financial-industry ad & announcement monitor (v11.0).** Watches 272 sources (198 apps + 35 institution sites + 20 financial media + 12 forums + 7 self-media) for ad placements, product recommendations and opinion signals across funds, banking, securities, insurance and wealth management. OCR (carousel frame-by-frame), text-intent classification and video poster extraction feed cross-institution comparison matrices, ad-copy similarity, reuse detection, sentiment & anomaly alerts, and a 14-section Word report. Public non-login pages only — no stored credentials or personal data.
+
+<p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>
