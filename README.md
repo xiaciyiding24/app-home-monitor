@@ -12,6 +12,19 @@
 
 ---
 
+<!-- quickstart:start -->
+## ⚡ 30 秒上手
+
+1. **让 Agent 自己装（推荐）**：把本仓库链接发给支持 `SKILL.md` 的 Agent（Claude Code / Codex / WorkBuddy 等），然后说：
+
+   > 帮我安装这个 Skill：https://github.com/xiaciyiding24/app-home-monitor。阅读 SKILL.md 后，用 app-home-monitor 看看我关注的机构最近 7 天的金融广告变化，并生成一份报告。
+
+2. **或者手动加载**：`git clone https://github.com/xiaciyiding24/app-home-monitor.git`，把仓库根目录（`SKILL.md` 所在处）放入你的 Agent Skills 目录。
+
+**环境**：Python · 272 个公开数据源 · [English quick start ↓](#english) · [回到顶部 ↑](#top)
+<!-- quickstart:end -->
+
+---
 金融机构专属公告广告监控与分析（v11.0）。监控 **272 个数据源**的广告投放、产品推荐与舆论信息，覆盖基金/银行/券商/保险/第三方销售/财富管理/期货等类别。
 
 ## 数据源（272 个）
