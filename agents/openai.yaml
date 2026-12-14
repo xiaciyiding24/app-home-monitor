@@ -1,0 +1,8 @@
+interface:
+  display_name: "金融机构公告广告监控与分析"
+  short_description: "监控 272 个数据源（198 家金融 APP / 35 家机构官网 / 20 家财经媒体 / 12 家财经论坛 / 7 个自媒体）的广告投放、新闻稿与舆论：全量机构爬取、广告位归一化与横向对比、轮播逐帧 OCR、竞品投放强度对比、情感分析与舆情异动预警，输出 14 板块 Word 报告、--share 广告图分享包与 --search 定向搜索；内置 MCP 服务器 14 个工具，stdio 模式零依赖可跑。"
+  brand_color: "#1F497D"
+  default_prompt: "Use $app-home-monitor to 监控金融机构公告广告（APP/官网/媒体/论坛/自媒体）并生成Word报告"
+
+policy:
+  allow_implicit_invocation: true
