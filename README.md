@@ -4,9 +4,9 @@
 
 ![封面：金融广告 全域监控 — Finance Ad & Announcement Monitor](assets/cover.png)
 
-> **中文** · 272 个公开数据源，轮播逐帧 OCR、情感趋势与跨机构广告对比，一份报告看清竞品动作。
+> **中文** · 金融机构广告监控：272 个数据源（APP / 官网 / 媒体 / 论坛），轮播 OCR、情感分析与横向对比，14 板块 Word 报告
 >
-> **English** · Monitor 272 public finance sources for ad creatives, product recommendations and opinion signals with carousel OCR, sentiment and anomaly alerts, cross-institution comparisons and 14-section Word reports.
+> **English** · Finance ad and announcement monitor: 272 sources (apps, sites, media, forums), carousel OCR, sentiment analysis, cross-institution matrices, 14-section Word reports
 
 **中文** · [English](#english)
 
