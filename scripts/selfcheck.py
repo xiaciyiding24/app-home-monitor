@@ -268,6 +268,8 @@ def check_hygiene() -> Check:
         if p.is_dir():
             continue
         rel = p.relative_to(BASE_DIR)
+        if rel.parts and rel.parts[0] == ".git":
+            continue  # 仓库自身的 Git 元数据不属于交付内容
         if any(part in BIDDEN_DIRS for part in rel.parts):
             bad.append(f"缓存目录残留: {rel}")
             continue

@@ -7,6 +7,8 @@ description_zh: "金融机构专属公告广告监控与分析：监控 272 个�
 description_en: "Announcement and advertising monitor for 272 finance data sources (198 apps, 35 institution sites, 20 media, 12 forums, 7 social channels): one-command full-market crawl (third-party sales + brokers + banks), unified ad-slot modeling, cross-institution ad-slot comparison with difference detection, carousel frame OCR, video poster extraction, competitor matrices, sentiment analysis, 14-section Word reports and public-opinion anomaly alerts. Built-in MCP server (14 tools, stdio works with zero extra deps); URL-level response cache, per-host rate limiting and parallel collectors."
 description: "金融机构专属公告广告监控与分析：监控 272 个数据源（198 家金融 APP、35 家机构官网、20 家财经媒体、12 家财经论坛、7 个自媒体）的广告投放与舆论信息，支持全量机构一键爬取（第三方销售+券商+银行）、多来源广告位统一建模、横向广告位多维对比与差异识别、轮播逐帧 OCR、视频海报提取、竞品对比矩阵、情感分析、14 大板块 Word 报告与舆情异动预警。内置 MCP 服务器（14 个工具，stdio 零依赖可跑）；URL 级响应缓存、域名限流与并行采集器优化运行效率。 触发：金融广告监控、金融 APP 广告监控、APP 首页广告监测、广告投放监测、广告位对比、轮播 OCR、视频海报提取、竞品广告对比、金融广告巡查、舆情异动预警、广告监控报告、app-home-monitor。"
 allowed-tools: Read, Write, Bash, WebFetch, AskUserQuestion
+license: MIT
+author: "Skill of Me"
 ---
 
 # 金融机构公告广告监控与分析（v11.0）
